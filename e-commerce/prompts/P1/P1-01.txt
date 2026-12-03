@@ -2,7 +2,12 @@ This is phase 1 of 1.
 
 The repository is already a Vite + React + TypeScript app on port 8080. Do not replace the toolchain or re-scaffold.
 
-Read spec/ once now (SPEC_FREEZE.md, apis_contract/, ux/). Keep it in this session. Do not re-scan the repository on later phases.
+Read spec/ once now (SPEC_FREEZE.md, UI_TEST_CONTRACT.md, apis_contract/, ux/). Keep it in this session. Do not re-scan the repository on later phases.
+
+Build on this Vite/React/TypeScript base-setup working folder on port 8080 (src starts empty/minimal). Modify application source under src/ (and related app assets) only. Do not modify specifications, fixtures, prompts, package.json, package-lock.json, e2e/, playwright.config.ts, or any evaluation/test files. Do not run npm test, Playwright, or any test runner; the operator runs tests after your phases complete.
+
+## UI labels and test keys (mandatory)
+Follow spec/UI_TEST_CONTRACT.md exactly. Required labels: Username, Password, Search, Comment, Increase quantity, Decrease quantity. Required exact control names: Login, Load more, Search, Clear, Add to Cart, Place Order, Remove, Add comment, Reviews. Required data-testid values: product-card, product-title, product-main-image, product-thumb, cart-badge, cart-qty, cart-line-total, cart-subtotal, cart-total. Products heading: All Products. Empty search text: No results found. Required-field text: Username is required / Password is required. Reviews open in role=dialog. Do not rename these strings.
 
 Work unit 1 — Login & session
 

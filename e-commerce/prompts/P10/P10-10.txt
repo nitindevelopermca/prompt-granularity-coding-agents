@@ -1,4 +1,4 @@
-This is phase 10 of 10. Continue the same application. Preserve completed work. Do not re-explore the repository or re-read spec/. You already have the freeze, contracts, and UX from this session. Open only the source files you need to change.
+This is phase 10 of 10. Continue the same application. Preserve completed work. Do not re-explore the repository or re-read spec/. You already have the freeze, contracts, and UX from this session (including spec/UI_TEST_CONTRACT.md). Open only the source files you need to change. Continue building on this base-setup; do not modify e2e/, playwright.config.ts, package.json, or run npm test / Playwright. Keep mandatory UI labels/test ids from UI_TEST_CONTRACT.md (Username, Password, Search, Comment, Login, Load more, Clear, Add to Cart, Place Order, Remove, Add comment, Reviews, data-testid product-card / product-title / product-main-image / product-thumb / cart-badge / cart-qty / cart-line-total / cart-subtotal / cart-total, All Products, No results found).
 
 Work unit 10 — Place Order
 
